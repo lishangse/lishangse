@@ -1,116 +1,36 @@
-👋 Hi, I'm Li Shangze
+<div align="center">
+  <!-- 动态打字机欢迎语（可将 lines= 后的文字替换为你的座右铭或签名，加号代表空格） -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=Hi+there%2C+I'm+%E4%BD%A0%E7%9A%84%E5%90%8D%E5%AD%97+%F0%9F%91%8B;Tinkering+with+Systems+%26+Code" alt="Typing SVG" />
+</div>
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=220&section=header&text=Li%20Shangze&fontSize=60&fontColor=ffffff&animation=fadeIn"/></div>🚀 About Me
+### 关于我 / About Me
 
-name: Li Shangze
-nickname: lishangse
-focus:
-  - Android Development
-  - System Customization
-  - Linux
-  - Open Source
-
-currently_learning:
-  - Android Internals
-  - KernelSU / Magisk
-  - Mobile System Optimization
-
-motto: "Keep exploring, keep building."
-
-热爱研究 Android 底层与开源技术。
-
-喜欢折腾：
-
-- 📱 Android 应用开发
-- 🔧 Android 系统优化与定制
-- 🐧 Linux 环境
-- ⚡ Root / KernelSU / Magisk 生态
-- 🎨 高质量 UI 与交互设计
+- 🔭 目前正在折腾：**系统底层 / 开源项目 / 自动化脚本**（可按需修改）
+- 🌱 持续探索：**Linux 内核、网络架构与开发工具链**
+- 💬 欢迎交流：任何关于技术折腾或开源协作的想法
+- 📫 联系我：`your-email@example.com`
 
 ---
 
-🛠 Tech Stack
+### 常用技术栈 / Tech Stack
 
-<div align="center"><img src="https://skillicons.dev/icons?i=android,kotlin,java,lua,linux,git,github,vscode"/></div>Mobile Development
-
-- Android App Development
-- AndLua / Lua Android Development
-- UI Animation & Interaction Design
-- System-level Debugging
-
-Android System
-
-- KernelSU
-- Magisk
-- GKI Kernel
-- Custom ROM Environment
-- Android Framework Exploration
-
-Tools
-
-- Git
-- Linux
-- ADB
-- TWRP
-- Open Source Tools
+<!-- 徽章采用扁平化极简风格 (flat-square)，可根据你的实际技能增删 -->
+<p align="left">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C/C++" />
+  <img src="https://img.shields.io/badge/Shell_Script-121011?style=flat-square&logo=gnu-bash&logoColor=white" alt="Shell" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+</p>
 
 ---
 
-📌 Featured Projects
+### GitHub 数据统计 / Stats
 
-❤️ Confession App
-
-«A creative Android project built with Lua.»
-
-Features:
-
-✨ Custom UI Design
-✨ Animation Effects
-✨ Music Playback
-✨ Interactive Pages
-✨ Dynamic Visual Effects
-
----
-
-🔧 Android Tweaking Lab
-
-Exploring:
-
-- Root solutions
-- System optimization
-- Kernel experiments
-- Android customization
-
----
-
-📊 GitHub Statistics
-
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=lishangse&show_icons=true&theme=tokyonight&hide_border=true"/><br/><img src="https://github-readme-streak-stats.herokuapp.com/?user=lishangse&theme=tokyonight&hide_border=true"/></div>---
-
-🌱 Currently Exploring
-
-Android Kernel
-      ↓
-Linux System
-      ↓
-Mobile Security
-      ↓
-Open Source Development
-
----
-
-💡 Philosophy
-
-«"Technology is not only about solving problems,
-but also about creating possibilities."»
-
----
-
-📫 Connect
-
-GitHub:
-"@lishangse" (https://github.com/lishangse)
-
-<div align="center">⭐ Thanks for visiting my profile ⭐
-
-<img src="https://komarev.com/ghpvc/?username=lishangse&style=flat-square&color=blue"/></div>
+<!-- 务必将下方两处 `你的GitHub用户名` 替换为你真实的 GitHub 账号 ID -->
+<p align="left">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=你的GitHub用户名&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&text_color=8B949E&icon_color=58A6FF" alt="GitHub Stats" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=你的GitHub用户名&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=8B949E" alt="Top Languages" />
+</p>
